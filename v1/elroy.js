@@ -16,8 +16,8 @@
    ========================================================================== */
 
 export const OWNER = {
-  name: "Elroy Project",
-  legal: "Elroy Project LLC",
+  name: "the Elroy Project",
+  legal: "Elroy Project",
   url: "https://elroyproject.com",
   links: [
     { name: "Terms of Service", url: "https://elroyproject.com/terms" },
