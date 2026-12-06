@@ -19,8 +19,8 @@
 import { OWNER } from "./elroy.js";
 
 export const SITE_FOOT = {
-  note: "{name} is free and open to everyone, with no payment, login, or app to install. As far as we know, every outside resource linked here is free too. {owner} isn't affiliated with those organizations and gets nothing for sharing them.",
-  made: "{name} is run by {legal}."
+  note: "{name} is/are free and open to everyone, with no payment, login, or app to install. The Elroy Project is committed to creating and amplifying open access resources. The Elroy Project is not affiliated with - nor do we receive any monetary contribution from - outside organizations whose resources are shared.",
+  made: "{name} is an {legal}."
 };
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
