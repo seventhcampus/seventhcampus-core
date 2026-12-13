@@ -1,4 +1,4 @@
-# The weekly link check every Elroy Project site shares.
+# The weekly link check every Seventh Campus site shares.
 #
 # Each site's repository keeps only a short file that calls this one on its
 # own schedule (see the README), plus a .lycheeignore for any sites it
@@ -66,7 +66,7 @@ jobs:
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
-          title: Broken links on ${{ inputs.site || 'core.elroyproject.com' }}
+          title: Broken links on ${{ inputs.site || 'core.seventhcampus.com' }}
           content-filepath: ./lychee/out.md
           labels: broken-links
 
