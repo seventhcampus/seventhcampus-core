@@ -1,26 +1,26 @@
 /* ==========================================================================
-   ELROY PROJECT: the footer every site shares
+   SEVENTH CAMPUS: the footer every site shares
    ==========================================================================
    The owner's legal pages, a note about what the site is and isn't, and
    one line about the owner. The owner's name and links come from
-   elroy.js; each site passes its own name. Every page of every site,
+   seventhcampus.js; each site passes its own name. Every page of every site,
    404 pages included, draws its footer from here, so there are no typed
    copies to keep in step.
 
    USE
-     import { renderSiteFoot } from "https://core.elroyproject.com/v1/site-foot.js";
+     import { renderSiteFoot } from "https://core.seventhcampus.com/v1/site-foot.js";
      renderSiteFoot(el, "", { name: "The Climate Trailway" });
      renderSiteFoot(el, '<p class="feedback">...</p>',  // a page's own line
        { name: "The Stewardship Wheel" });            // on top
-     renderSiteFoot(el, "", { name: "Elroy Project Cards",
+     renderSiteFoot(el, "", { name: "Seventh Campus Cards",
        extra: "One more sentence for the note." });     // an added sentence
    ========================================================================== */
 
-import { OWNER } from "./elroy.js";
+import { OWNER } from "./seventhcampus.js";
 
 export const SITE_FOOT = {
-  note: "{name} is/are free and open to everyone, with no payment, login, or app to install. The Elroy Project is committed to creating and amplifying open access resources. The Elroy Project is not affiliated with - nor do we receive any monetary contribution from - outside organizations whose resources are shared.",
-  made: "{name} is an {legal}."
+  note: "{name} is/are free and open to everyone, with no payment, login, or app to install. {owner} is committed to creating and amplifying open access resources. {owner} is not affiliated with - nor do we receive any monetary contribution from - outside organizations whose resources are shared.",
+  made: "{name} is run by {legal}."
 };
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;")

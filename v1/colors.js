@@ -1,8 +1,8 @@
 /* ==========================================================================
-   ELROY PROJECT: the one source of truth for what each color means
+   SEVENTH CAMPUS: the one source of truth for what each color means
    ==========================================================================
-   Every Elroy Project site reads the Climate Color system from here, at
-   core.elroyproject.com/v1/, so nothing drifts out of sync.
+   Every Seventh Campus site reads the Climate Color system from here, at
+   core.seventhcampus.com/v1/, so nothing drifts out of sync.
    What lives where in v1/:
 
      colors.js      What each color MEANS (this file): the six colors,
@@ -11,7 +11,8 @@
      atlas.css      What everything LOOKS like: the brand colors, their
                     text shades and light tints, plus the styles every
                     site shares (header, footer, pills, buttons, cards).
-     elroy.js       Who owns every site (Elroy Project, its legal links),
+     seventhcampus.js
+                    Who owns every site (Seventh Campus, its legal links),
                     and every site's name and address.
      site-foot.js   The footer every site shares.
      wheel.js       The Stewardship Wheel, drawn from this file.

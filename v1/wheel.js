@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ELROY PROJECT: the Stewardship Wheel itself (one copy, with options)
+   SEVENTH CAMPUS: the Stewardship Wheel itself (one copy, with options)
    ==========================================================================
    Draws the six-color Stewardship Wheel from colors.js (order, names,
    archetypes, words, label colors) and atlas.css (the colors, the 18
@@ -8,7 +8,7 @@
    deck CC_Branding_091926.pptx, slide 6), with six wedges.
 
    USE
-     import { renderWheel } from "https://core.elroyproject.com/v1/wheel.js";
+     import { renderWheel } from "https://core.seventhcampus.com/v1/wheel.js";
      renderWheel(el, { variant: "brand" });
 
    OPTIONS (all optional)

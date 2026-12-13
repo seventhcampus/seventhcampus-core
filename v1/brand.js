@@ -10,7 +10,7 @@ import { COLORS, COLOR_KEYS, getColor, colorValue } from "./colors.js";
 import { renderSiteFoot } from "./site-foot.js";
 import { renderWheel, wheelSVG, FONT_CSS } from "./wheel.js";
 
-renderSiteFoot(document.getElementById("siteFoot"), "", { name: "The Elroy Project core" });
+renderSiteFoot(document.getElementById("siteFoot"), "", { name: "The Seventh Campus core" });
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 

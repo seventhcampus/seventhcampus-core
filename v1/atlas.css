@@ -1,8 +1,8 @@
 /* ==========================================================================
-   ELROY PROJECT ATLAS: how every Elroy Project site looks
+   SEVENTH CAMPUS ATLAS: how every Seventh Campus site looks
    ==========================================================================
    Every page of every site loads this file first, from
-   core.elroyproject.com/v1/atlas.css. It is the only place the brand
+   core.seventhcampus.com/v1/atlas.css. It is the only place the brand
    colors, their text shades, and their light tints are written down, and
    it holds the pieces every site shares: the base text, the page header,
    the footer, pills, buttons, the color card, and plain content cards.
@@ -314,7 +314,7 @@ body {
     }
 }
 
-/* "from Elroy Project": the small tag under a site's title, linking to
+/* "from Seventh Campus": the small tag under a site's title, linking to
    the owner. Each site sets its own spacing. */
 .page-header .by {
   font-size: 0.95rem;

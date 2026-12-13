@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ELROY PROJECT: one card per color
+   SEVENTH CAMPUS: one card per color
    ==========================================================================
    The card a color shows wherever a color is introduced (the Stewardship
    Wheel, for one). It shows the color with its archetype, what it
@@ -8,7 +8,7 @@
    colors.js; the card's look is in atlas.css (.color-card).
 
    USE
-     import { colorCard } from "https://core.elroyproject.com/v1/color-card.js";
+     import { colorCard } from "https://core.seventhcampus.com/v1/color-card.js";
      el.innerHTML = colorCard("Blue", { href: trailUrl("Blue") });
 
    OPTIONS (all optional)
