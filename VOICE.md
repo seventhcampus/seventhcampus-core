@@ -1,21 +1,21 @@
-# The Elroy Project voice
+# The Seventh Campus voice
 
-How every Elroy Project site writes and looks. Each project's README links
+How every Seventh Campus site writes and looks. Each project's README links
 here instead of repeating these rules; when a rule changes, it changes
 here.
 
 ## Who's speaking
 
-* **Elroy Project** is the owner and the voice of every project. A project
-  names it as "from Elroy Project", linked to elroyproject.com.
-* The legal name, **Elroy Project LLC**, appears only in the footer's last
-  line ("The Climate Trailway is run by Elroy Project LLC.").
-* Never write "Elroy Project project". Use "from Elroy Project" or "run by
-  Elroy Project".
+* **Seventh Campus** is the owner and the voice of every project. A project
+  names it as "from Seventh Campus", linked to seventhcampus.com.
+* The legal name, **Seventh Campus LLC**, appears only in the footer's last
+  line ("The Climate Trailway is run by Seventh Campus LLC.").
+* Never write "Seventh Campus project". Use "from Seventh Campus" or "run by
+  Seventh Campus".
 * Projects keep their own names: **the Climate Trailway**, **the
   Stewardship Wheel**, **Earthling Emoji**.
 * The owner's name, address, and legal links are written once, in
-  `v1/elroy.js`, and every footer draws them from `v1/site-foot.js`. No site
+  `v1/seventhcampus.js`, and every footer draws them from `v1/site-foot.js`. No site
   types them itself.
 
 ## The message
