@@ -51,6 +51,11 @@ here.
 ## Looks
 
 * The brand colors, text shades, and tints live only in `v1/atlas.css`.
+* The fonts live only in `v1/atlas.css`, as `--font-body` and
+  `--font-display`. A site that needs a different font sets its own value
+  for one of these in its stylesheet, and loads that font in its pages;
+  it never types a font name anywhere else.
+* Scroll bars stay visible on every site.
 * **Contrast:** all text clears 4.5:1. The brand page (`v1/index.html`)
   checks the palette live.
 * Text on a full brand color uses that color's `label` (black or white)
