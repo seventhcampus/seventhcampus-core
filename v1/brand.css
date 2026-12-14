@@ -5,7 +5,7 @@
    ========================================================================== */
 
 body { text-align: left; }
-h1, h2 { font-family: 'ADLaM Display', 'Varela Round', sans-serif; font-weight: 400; color: var(--text-primary); }
+h1, h2 { font-family: var(--font-display); font-weight: 400; color: var(--text-primary); }
 h1 { font-size: 2rem; margin: 0 0 0.5rem; }
 h2 { font-size: 1.4rem; margin: 3rem 0 0.5rem; }
 p { color: var(--text-secondary); line-height: 1.55; max-width: 70ch; }

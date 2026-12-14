@@ -47,15 +47,30 @@
   --green-tint-1: #E2F0D9; --green-tint-2: #C5E0B4; --green-tint-3: #A9D18E;
   --blue-tint-1: #DEEBF7; --blue-tint-2: #BDD7EE; --blue-tint-3: #71AADD;
 
-  /* Words on the wheel's outer ring (wheel.js), on the 18 tints above.
-     A little darker than the brand deck's gray, so it clears 4.5:1 on all
-     18 (4.9:1 at the least, on --red-tint-3). */
-  --wheel-word-text: #333333;
+  /* Words on any of the 18 tints above: a little darker than the brand
+     deck's gray, so it clears 4.5:1 on all 18 (4.9:1 at the least, on
+     --red-tint-3). The wheel's outer ring (wheel.js) uses it by its older
+     name, --wheel-word-text. */
+  --text-on-tint: #333333;
+  --wheel-word-text: var(--text-on-tint);
 
   /* Brand Accents */
   --brand-sky: #74C1DF;
   --brand-teal: #1494B9;
   --brand-lime: #90BB3E;
+
+  /* The Lodge's teal, for the Climate Trailway's Lodge and the topic
+     cards. --lodge clears 4.5:1 on white. */
+  --lodge: #0F7393;
+  --lodge-tint: #E1F1F7;
+
+  /* Fonts. Every site's text and headings use these two, so a font is
+     written down only here. A site that needs a different font sets its
+     own value for one of these in its stylesheet's :root, and loads that
+     font in its pages. --font-body is the text; --font-display is for
+     titles and headings. */
+  --font-body: 'Varela Round', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'ADLaM Display', 'Varela Round', sans-serif;
 
   /* Global Light UI Colors */
   --bg-primary: #FFFFFF;
@@ -83,7 +98,7 @@
 html, body {
   background: var(--bg-primary);
   color: var(--text-primary);
-  font-family: 'Varela Round', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   line-height: 1.6;
   max-width: none;
@@ -91,17 +106,14 @@ html, body {
   padding: 0;
 }
 
-/* Hide scrollbar for Chrome, Safari, and Opera */
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
-  display: none;
-}
-
-/* Hide scrollbar for IE, Edge, and Firefox */
-html,
-body {
-  -ms-overflow-style: none;  /* IE and Legacy Edge */
-  scrollbar-width: none;     /* Firefox */
+/* Words only screen readers get. */
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 /* Keeps the page's first and last margins inside the page. */
@@ -164,7 +176,7 @@ body {
 }
 
 .page-header h1 {
-  font-family: 'ADLaM Display', 'Varela Round', sans-serif;
+  font-family: var(--font-display);
   font-size: 2.3rem;
   font-weight: 500;
   color: var(--brand-teal);
